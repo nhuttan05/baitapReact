@@ -1,0 +1,29 @@
+.app-container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    /* Căn giữa các khối theo chiều ngang */
+  justify-content: flex-start; 
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  padding: 50px 20px;
+  gap: 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+  justify-items: center; /* Căn giữa từng item bên trong grid */
+}
+
+/* Responsive giữ nguyên như bạn đã làm rất tốt */
+@media (max-width: 1024px) {
+  .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .product-grid { grid-template-columns: 1fr; }
+}
